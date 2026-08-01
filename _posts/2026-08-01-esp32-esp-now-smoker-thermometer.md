@@ -40,4 +40,4 @@ The hardware is the most intriguing part of the build, but to hit any sort of ti
 
 The software side is still a work in progress. Right now, viewing current and past temperatures is functional, but ultimately a bit boring. What I really want is for the system to scream at me when the smoker goes out of range and alert everyone in the house. Down the road, I want software that helps me actually improve: deeper logging to track every smoke, eventually turning into step-by-step instructions so simple a four-year-old could pull off perfect baby back ribs.
 
-Honestly, though, it is just a glorified thermometer, and nobody actually cares that much. But if we can actually add a PID controller—a massive if—that might actually turn it into something genuinely interesting.
+Honestly, though, it is just a glorified thermometer, and nobody actually cares that much. But if we can actually add a PID controller, then that might actually turn this into something genuinely interesting.
